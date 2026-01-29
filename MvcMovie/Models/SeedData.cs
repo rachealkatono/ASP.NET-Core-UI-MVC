@@ -45,15 +45,36 @@ public static class SeedData
                     Rating = "PG",
                     Price = 9.99M
                 },
-                new Movie
-                {
-                    Title = "Rio Bravo",
-                    ReleaseDate = DateTime.Parse("1959-4-15"),
-                    Genre = "Western",
-                    Rating = "R",
-                    Price = 3.99M
-                }
-            );
+        new Movie
+        {
+            Title = "Rio Bravo",
+            ReleaseDate = DateTime.Parse("1959-4-15"),
+            Genre = "Western",
+            Rating = "R",
+            Price = 3.99M
+        },
+        new Movie
+        {
+            Title = "Inception",
+            ReleaseDate = DateTime.Parse("2010-07-16"),
+            Genre = "Sci-Fi",
+            Price = 14.99M
+        },
+        new Movie
+        {
+            Title = "Black Panther",
+            ReleaseDate = DateTime.Parse("2018-02-16"),
+            Genre = "Action",
+            Price = 16.99M
+        },
+        new Movie
+        {
+            Title = "The Pursuit of Happyness",
+            ReleaseDate = DateTime.Parse("2006-12-15"),
+            Genre = "Drama",
+            Price = 12.99M
+        }
+    );
 
             context.SaveChanges();
         }

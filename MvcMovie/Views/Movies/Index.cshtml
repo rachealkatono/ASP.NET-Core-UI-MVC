@@ -1,10 +1,10 @@
 @model MvcMovie.Models.MovieGenreViewModel
 
 @{
-    ViewData["Title"] = "Index";
+    ViewData["Title"] = "My Movies";
 }
 
-<h1>Index</h1>
+<h1>My Movies</h1>
 
 <p>
     <a asp-action="Create">Create New</a>
@@ -19,6 +19,13 @@
         <label>Title: <input type="text" asp-for="SearchString" /></label>
         <input type="submit" value="Filter" />
     </p>
+
+    <form asp-controller="Movies" asp-action="Index" method="get" class="filter-form">
+    <label for="movieYear">Show movies from year:</label>
+    <input type="number" name="movieYear" min="1900" max="2100" />
+    <input type="submit" value="Filter" />
+</form>
+
 </form>
 <table class="table">
    <thead>
